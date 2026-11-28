@@ -20,7 +20,7 @@ export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
   const scope = searchParams.get("scope");
 
-  const db = await readDb();
+  const db = await readDb({ fresh: true });
 
   let list = db.appointments;
 

@@ -14,7 +14,7 @@ export async function GET(req: Request) {
     );
   }
 
-  const db = await readDb();
+  const db = await readDb({ fresh: true });
   const doctor = db.doctors.find(
     (d) => d.id === doctorId && d.isActive && d.isVisible
   );

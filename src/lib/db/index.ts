@@ -2,6 +2,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
+import { cache } from "react";
 import type { HospitalDatabase } from "@/types/hospital";
 import { createSeedDatabase } from "@/lib/db/seed";
 import { isSupabaseConfigured } from "@/lib/db/supabase-client";
@@ -54,10 +55,51 @@ function ensureDbFile(): HospitalDatabase {
   }
 }
 
-export async function readDb(): Promise<HospitalDatabase> {
+const READ_CACHE_TTL_MS = 5000;
+let cachedSupabaseDb: HospitalDatabase | null = null;
+let cachedSupabaseAt = 0;
+let inFlightSupabaseRead: Promise<HospitalDatabase> | null = null;
+
+export function invalidateDbCache() {
+  cachedSupabaseDb = null;
+  cachedSupabaseAt = 0;
+}
+
+const getRequestCachedSupabaseDb = cache(async (): Promise<HospitalDatabase> => {
+  if (
+    cachedSupabaseDb &&
+    Date.now() - cachedSupabaseAt < READ_CACHE_TTL_MS
+  ) {
+    return cachedSupabaseDb;
+  }
+
+  if (!inFlightSupabaseRead) {
+    inFlightSupabaseRead = readSupabaseDb()
+      .then((data) => {
+        cachedSupabaseDb = data;
+        cachedSupabaseAt = Date.now();
+        return data;
+      })
+      .finally(() => {
+        inFlightSupabaseRead = null;
+      });
+  }
+
+  return inFlightSupabaseRead;
+});
+
+export async function readDb(options?: {
+  fresh?: boolean;
+}): Promise<HospitalDatabase> {
   await mutexChain;
   if (isSupabaseConfigured()) {
-    return readSupabaseDb();
+    if (options?.fresh) {
+      const freshData = await readSupabaseDb();
+      cachedSupabaseDb = freshData;
+      cachedSupabaseAt = Date.now();
+      return freshData;
+    }
+    return getRequestCachedSupabaseDb();
   }
   return ensureDbFile();
 }
@@ -68,10 +110,13 @@ export async function mutateDb<T>(
   let result!: T;
   const run = async () => {
     if (isSupabaseConfigured()) {
+      invalidateDbCache();
       const prev = await readSupabaseDb();
       const next = structuredClone(prev);
       result = await mutator(next);
       await writeSupabaseDb(prev, next);
+      cachedSupabaseDb = next;
+      cachedSupabaseAt = Date.now();
       return;
     }
 

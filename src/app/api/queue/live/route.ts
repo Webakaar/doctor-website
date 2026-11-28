@@ -46,7 +46,10 @@ export async function GET(req: Request) {
     return NextResponse.json({ error: "Invalid date format." }, { status: 400 });
   }
 
-  const [db, user] = await Promise.all([readDb(), getCurrentUser()]);
+  const [db, user] = await Promise.all([
+    readDb({ fresh: true }),
+    getCurrentUser()
+  ]);
   const rules = db.websiteSettings.bookingSettings;
 
   const activeDoctors = db.doctors.filter(

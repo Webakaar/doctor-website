@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { cache } from "react";
 import { cookies } from "next/headers";
 import bcrypt from "bcryptjs";
 import { readDb } from "@/lib/db";
@@ -73,7 +74,7 @@ export function toPublicUser(
   return { ...rest, doctorId };
 }
 
-export async function getCurrentUser(): Promise<PublicUser | null> {
+export const getCurrentUser = cache(async (): Promise<PublicUser | null> => {
   const cookieStore = await cookies();
   const token = cookieStore.get(SESSION_COOKIE_NAME)?.value;
   if (!token) return null;
@@ -91,7 +92,7 @@ export async function getCurrentUser(): Promise<PublicUser | null> {
       : undefined;
 
   return toPublicUser(profile, doctor?.id);
-}
+});
 
 export function hasAdminPermission(
   user: PublicUser | null,
