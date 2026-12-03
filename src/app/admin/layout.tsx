@@ -108,6 +108,7 @@ export default async function AdminPanelLayout({
     <PanelShell
       title="Admin Panel"
       hospitalName={db.websiteSettings.hospitalName}
+      logoUrl={db.websiteSettings.logoUrl}
       user={user}
       navItems={navItems}
     >

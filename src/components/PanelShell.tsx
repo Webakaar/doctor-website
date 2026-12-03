@@ -62,12 +62,14 @@ const ICONS = {
 export function PanelShell({
   title,
   hospitalName,
+  logoUrl,
   user,
   navItems,
   children
 }: {
   title: string;
   hospitalName: string;
+  logoUrl?: string;
   user: PublicUser;
   navItems: PanelNavItem[];
   children: React.ReactNode;
@@ -85,15 +87,19 @@ export function PanelShell({
   const sidebarContent = (
     <div className="flex h-full flex-col justify-between bg-slate-950 p-4 text-slate-200">
       <div>
-        <div className="flex items-center justify-between px-2 py-2">
-          <Link href="/" className="flex items-center gap-2.5 text-white">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600">
-              <Cross className="h-5 w-5" />
+        <div className="flex items-center justify-between px-1 py-2">
+          <Link href="/" className="block">
+            <div className="rounded-xl bg-white px-3 py-2 shadow-sm">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={logoUrl || "/images/doclogo.png"}
+                alt={hospitalName}
+                className="h-8 w-auto max-w-[165px] object-contain"
+              />
             </div>
-            <div className="leading-tight">
-              <span className="block text-sm font-bold">{hospitalName}</span>
-              <span className="block text-[11px] text-brand-300">{title}</span>
-            </div>
+            <span className="mt-2 block px-1 text-[11px] font-bold uppercase tracking-wider text-brand-300">
+              {title}
+            </span>
           </Link>
           <button
             type="button"

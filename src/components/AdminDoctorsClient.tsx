@@ -418,7 +418,7 @@ export function AdminDoctorsClient({
                     onChange={(e) =>
                       setEditing({ ...editing, loginEmail: e.target.value })
                     }
-                    placeholder="doctor@auracare.example"
+                    placeholder="doctor@bookmydocindia.com"
                     className="input-clinical text-xs"
                   />
                 </div>

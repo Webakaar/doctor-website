@@ -66,7 +66,7 @@ export function AboutPillarsSection({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/facility-room.jpg"
-                alt="AuraCare Modern Hospital Suite"
+                alt="BookMyDoc India Modern Clinical Suite"
                 className="h-[340px] w-full object-cover transition duration-700 group-hover:scale-105 sm:h-[380px]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-transparent to-transparent" />

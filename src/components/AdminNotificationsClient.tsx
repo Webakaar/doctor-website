@@ -28,7 +28,7 @@ export function AdminNotificationsClient({
 }) {
   const [cfg, setCfg] = useState(initialConfig);
   const [logs, setLogs] = useState(initialLogs);
-  const [testEmail, setTestEmail] = useState("patient@auracare.example");
+  const [testEmail, setTestEmail] = useState("patient@bookmydocindia.com");
   const [testSmsMobile, setTestSmsMobile] = useState("+91 98200 22001");
   const [testWaMobile, setTestWaMobile] = useState("+91 98200 22001");
   const [saving, setSaving] = useState(false);

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Clock, Cross, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Clock, Mail, MapPin, Phone } from "lucide-react";
 import type { WebsiteSettings } from "@/types/hospital";
 
 export function PublicFooter({ settings }: { settings: WebsiteSettings }) {
@@ -10,18 +10,16 @@ export function PublicFooter({ settings }: { settings: WebsiteSettings }) {
         <div className="overflow-hidden rounded-[2rem] bg-white p-8 shadow-2xl shadow-blue-950/20 sm:p-12">
           {/* Top Bar inside Footer Card */}
           <div className="flex flex-col justify-between gap-6 border-b border-slate-100 pb-8 lg:flex-row lg:items-center">
-            <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#06213e] text-white">
-                <Cross className="h-5 w-5" />
-              </div>
-              <div>
-                <span className="block text-lg font-extrabold text-slate-900">
-                  {settings.hospitalName}
-                </span>
-                <span className="block text-xs text-slate-500">
-                  {settings.tagline}
-                </span>
-              </div>
+            <div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={settings.logoUrl || "/images/doclogo.png"}
+                alt={settings.hospitalName}
+                className="h-11 w-auto max-w-[210px] object-contain sm:h-12"
+              />
+              <span className="mt-1.5 block text-xs text-slate-500">
+                {settings.tagline}
+              </span>
             </div>
 
             <div className="flex flex-wrap items-center gap-3">

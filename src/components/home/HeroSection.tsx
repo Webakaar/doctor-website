@@ -156,7 +156,7 @@ export function HeroSection({
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/hero-doctor.jpg"
-                  alt="AuraCare Chief Specialist"
+                  alt="BookMyDoc India Chief Specialist"
                   className="h-full w-full object-cover object-top"
                 />
               </div>

@@ -27,6 +27,7 @@ export default async function DoctorPanelLayout({
     <PanelShell
       title="Doctor Panel"
       hospitalName={db.websiteSettings.hospitalName}
+      logoUrl={db.websiteSettings.logoUrl}
       user={user}
       navItems={DOCTOR_NAV}
     >

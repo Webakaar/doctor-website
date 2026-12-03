@@ -31,9 +31,9 @@ export interface ServiceSeoContent {
 const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
   cardiology: {
     seoTitle:
-      "Cardiology & Heart Care in Mumbai | Best Cardiologists & Cardiac Screening | AuraCare",
+      "Cardiology & Heart Care in Mumbai | Best Cardiologists & Cardiac Screening | BookMyDoc India",
     seoDescription:
-      "Consult senior cardiologists at AuraCare Hospital for preventive heart screening, 2D Echo, ECG, hypertension, arrhythmia, and coronary care. Book online with instant confirmation.",
+      "Consult senior cardiologists at BookMyDoc India for preventive heart screening, 2D Echo, ECG, hypertension, arrhythmia, and coronary care. Book online with instant confirmation.",
     keywords: [
       "cardiology hospital",
       "best cardiologist near me",
@@ -44,7 +44,7 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
     ],
     heroBadge: "Cardiac Sciences & Preventive Heart Clinic",
     overviewParagraphs: [
-      "Cardiovascular health requires proactive monitoring, accurate non-invasive diagnostics, and individualized medical guidance. At AuraCare Multispeciality Hospital, our Cardiology & Heart Care department delivers comprehensive outpatient cardiac consultations for patients managing high blood pressure, cholesterol imbalances, palpitations, chest discomfort, and long-term coronary risk.",
+      "Cardiovascular health requires proactive monitoring, accurate non-invasive diagnostics, and individualized medical guidance. At BookMyDoc India, our Cardiology & Heart Care department delivers comprehensive outpatient cardiac consultations for patients managing high blood pressure, cholesterol imbalances, palpitations, chest discomfort, and long-term coronary risk.",
       "Rather than rushing through symptoms, our senior cardiologists review your complete medical history, lifestyle factors, family history, and prior reports alongside on-site 12-lead ECG, 2D Echocardiography, and ambulatory rhythm assessments. Every patient leaves with an actionable, easy-to-follow care plan covering medication precision, heart-healthy nutrition, and safe physical activity.",
       "For individuals over age 35 or those living with diabetes, thyroid imbalance, or workplace stress, our Preventive Heart Clinic identifies subtle cardiovascular markers early—helping protect long-term heart function before urgent complications arise."
     ],
@@ -161,9 +161,9 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
 
   orthopedics: {
     seoTitle:
-      "Orthopedics & Joint Care | Bone, Spine & Sports Injury Specialists | AuraCare",
+      "Orthopedics & Joint Care | Bone, Spine & Sports Injury Specialists | BookMyDoc India",
     seoDescription:
-      "Book appointments with orthopedic surgeons at AuraCare Hospital for knee pain, arthritis, sports injuries, spine care, and joint replacement guidance.",
+      "Book appointments with orthopedic surgeons at BookMyDoc India for knee pain, arthritis, sports injuries, spine care, and joint replacement guidance.",
     keywords: [
       "orthopedic doctor",
       "knee pain specialist",
@@ -174,7 +174,7 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
     ],
     heroBadge: "Musculoskeletal, Spine & Joint Care",
     overviewParagraphs: [
-      "Mobility shapes everyday independence. At AuraCare Multispeciality Hospital, our Orthopedics & Joint Care department treats acute injuries, chronic joint degeneration, ligament tears, and spine discomfort using conservative, rehabilitation-first protocols whenever possible and surgical precision when indicated.",
+      "Mobility shapes everyday independence. At BookMyDoc India, our Orthopedics & Joint Care department treats acute injuries, chronic joint degeneration, ligament tears, and spine discomfort using conservative, rehabilitation-first protocols whenever possible and surgical precision when indicated.",
       "Whether you are an athlete recovering from an ACL or rotator cuff strain, an office professional dealing with cervical or lumbar disc pain, or an older adult evaluating knee osteoarthritis options, our orthopedic specialists pair physical biomechanics exams with digital imaging to pinpoint the root cause.",
       "Every treatment roadmap integrates targeted physiotherapy, posture ergonomics, bone density optimization, and clear discussions around minimally invasive arthroscopy or joint replacement timelines—empowering you to regain pain-free movement safely."
     ],
@@ -291,9 +291,9 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
 
   pediatrics: {
     seoTitle:
-      "Pediatrics & Child Care Clinic | Newborn Check-Ups & Vaccinations | AuraCare",
+      "Pediatrics & Child Care Clinic | Newborn Check-Ups & Vaccinations | BookMyDoc India",
     seoDescription:
-      "Trusted pediatricians at AuraCare Hospital for newborn care, childhood immunisations, growth monitoring, nutrition, and acute child illness consultations.",
+      "Trusted pediatricians at BookMyDoc India for newborn care, childhood immunisations, growth monitoring, nutrition, and acute child illness consultations.",
     keywords: [
       "pediatrician near me",
       "child specialist hospital",
@@ -304,7 +304,7 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
     ],
     heroBadge: "Newborn, Child & Adolescent Health",
     overviewParagraphs: [
-      "Children need gentle clinical expertise tailored to every stage of growth—from the first days after birth through school age and adolescence. AuraCare's Pediatrics & Child Care department offers calm, child-friendly outpatient suites designed to put both young patients and parents at ease.",
+      "Children need gentle clinical expertise tailored to every stage of growth—from the first days after birth through school age and adolescence. BookMyDoc India's Pediatrics & Child Care department offers calm, child-friendly outpatient suites designed to put both young patients and parents at ease.",
       "Led by experienced pediatric and neonatology specialists, our clinic oversees routine developmental milestone checks, IAP/WHO immunisation schedules, feeding and nutrition counselling, and prompt evaluation of childhood fevers, respiratory infections, allergies, and tummy troubles.",
       "With strict time-slot scheduling and zero waiting-room chaos, families receive unhurried consultations where every parent question—from sleep routines and teething to immunity and growth percentiles—is answered clearly."
     ],
@@ -421,9 +421,9 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
 
   neurology: {
     seoTitle:
-      "Neurology & Brain Care | Migraine, Epilepsy & Stroke Recovery Specialists | AuraCare",
+      "Neurology & Brain Care | Migraine, Epilepsy & Stroke Recovery Specialists | BookMyDoc India",
     seoDescription:
-      "Consult expert neurologists at AuraCare Hospital for chronic migraines, seizures, vertigo, neuropathy, memory concerns, and stroke rehabilitation. Book online.",
+      "Consult expert neurologists at BookMyDoc India for chronic migraines, seizures, vertigo, neuropathy, memory concerns, and stroke rehabilitation. Book online.",
     keywords: [
       "neurologist near me",
       "migraine specialist doctor",
@@ -434,7 +434,7 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
     ],
     heroBadge: "Neurosciences, Spine & Nerve Clinic",
     overviewParagraphs: [
-      "Neurological symptoms such as recurring migraines, tingling limbs, dizziness, or memory changes can disrupt work and family life if left uninvestigated. AuraCare's Neurology & Brain Care department offers thorough clinical evaluations grounded in modern neuro-diagnostics.",
+      "Neurological symptoms such as recurring migraines, tingling limbs, dizziness, or memory changes can disrupt work and family life if left uninvestigated. BookMyDoc India's Neurology & Brain Care department offers thorough clinical evaluations grounded in modern neuro-diagnostics.",
       "Our specialist neurologists take detailed symptom timelines and perform structured cranial nerve, motor, sensory, and balance examinations to differentiate benign headaches or peripheral nerve compression from deeper vascular or seizure disorders.",
       "By combining targeted EEG, nerve conduction studies, and multidisciplinary neuro-rehabilitation planning, we deliver clear diagnoses and personalised preventive therapies designed for sustained neurological comfort."
     ],
@@ -551,9 +551,9 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
 
   dermatology: {
     seoTitle:
-      "Dermatology & Skin Care | Eczema, Acne, Hair Loss & Allergy Doctors | AuraCare",
+      "Dermatology & Skin Care | Eczema, Acne, Hair Loss & Allergy Doctors | BookMyDoc India",
     seoDescription:
-      "Consult medical dermatologists at AuraCare Hospital for acne, eczema, psoriasis, hair fall, skin allergies, fungal infections, and mole screening.",
+      "Consult medical dermatologists at BookMyDoc India for acne, eczema, psoriasis, hair fall, skin allergies, fungal infections, and mole screening.",
     keywords: [
       "dermatologist near me",
       "skin specialist hospital",
@@ -564,7 +564,7 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
     ],
     heroBadge: "Clinical Dermatology, Hair & Allergy Care",
     overviewParagraphs: [
-      "Healthy skin, hair, and nails often mirror internal immune, hormonal, and environmental balance. AuraCare's Dermatology & Skin Care department focuses on evidence-based clinical dermatology—diagnosing persistent rashes, acne, pigment shifts, hair thinning, and skin allergies safely without gimmicks.",
+      "Healthy skin, hair, and nails often mirror internal immune, hormonal, and environmental balance. BookMyDoc India's Dermatology & Skin Care department focuses on evidence-based clinical dermatology—diagnosing persistent rashes, acne, pigment shifts, hair thinning, and skin allergies safely without gimmicks.",
       "Our qualified MD dermatologists examine skin lesions with clinical dermoscopy, identify hidden allergic or fungal triggers, and avoid unnecessary steroid overuse. Every regimen is tailored to Indian skin types, climate humidity, and your daily routine.",
       "Whether managing childhood atopic eczema, adult hormonal acne, chronic psoriasis, or sudden hair shedding, patients receive clear, step-by-step topical and medical guidance backed by measurable follow-up milestones."
     ],
@@ -681,9 +681,9 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
 
   "general-medicine": {
     seoTitle:
-      "General & Internal Medicine | Physicians, Diabetes & Preventive Health | AuraCare",
+      "General & Internal Medicine | Physicians, Diabetes & Preventive Health | BookMyDoc India",
     seoDescription:
-      "Book appointments with senior internal medicine physicians at AuraCare Hospital for fever, diabetes, thyroid care, fatigue, and comprehensive adult health checks.",
+      "Book appointments with senior internal medicine physicians at BookMyDoc India for fever, diabetes, thyroid care, fatigue, and comprehensive adult health checks.",
     keywords: [
       "general physician near me",
       "internal medicine doctor",
@@ -694,7 +694,7 @@ const SERVICE_CONTENT_MAP: Record<string, ServiceSeoContent> = {
     ],
     heroBadge: "Adult Primary Care, Diabetes & Metabolic Clinic",
     overviewParagraphs: [
-      "Internal Medicine is the cornerstone of comprehensive adult healthcare. At AuraCare Multispeciality Hospital, our General & Internal Medicine physicians serve as your trusted first point of contact for acute illnesses, lingering fatigue, complex multi-system symptoms, and lifelong chronic condition management.",
+      "Internal Medicine is the cornerstone of comprehensive adult healthcare. At BookMyDoc India, our General & Internal Medicine physicians serve as your trusted first point of contact for acute illnesses, lingering fatigue, complex multi-system symptoms, and lifelong chronic condition management.",
       "Our senior physicians specialize in coordinating care for Type 2 diabetes, thyroid disorders, hypertension, respiratory infections, digestive upsets, and micronutrient deficiencies—ensuring your medications work harmoniously without unnecessary polypharmacy.",
       "Whether you need prompt diagnosis for a seasonal fever, structured metabolic control to bring HbA1c back into target range, or an annual preventive health review with coordinated specialist referrals, our team delivers thorough, patient-centred care."
     ],
@@ -815,8 +815,8 @@ export function getServiceSeoContent(service: Service): ServiceSeoContent {
   if (existing) return existing;
 
   return {
-    seoTitle: `${service.name} | ${service.category} Specialists | AuraCare Hospital`,
-    seoDescription: `${service.shortDescription} Book a verified specialist consultation online at AuraCare Multispeciality Hospital.`,
+    seoTitle: `${service.name} | ${service.category} Specialists | BookMyDoc India`,
+    seoDescription: `${service.shortDescription} Book a verified specialist consultation online at BookMyDoc India.`,
     keywords: [
       service.name.toLowerCase(),
       service.category.toLowerCase(),
@@ -826,7 +826,7 @@ export function getServiceSeoContent(service: Service): ServiceSeoContent {
     heroBadge: service.category,
     overviewParagraphs: [
       service.fullDescription,
-      `At AuraCare Multispeciality Hospital, our ${service.name} team focuses on clear clinical communication, evidence-based diagnostics, and coordinated outpatient follow-up tailored to each patient.`
+      `At BookMyDoc India, our ${service.name} team focuses on clear clinical communication, evidence-based diagnostics, and coordinated outpatient follow-up tailored to each patient.`
     ],
     conditionsTreated: [
       `Acute and chronic ${service.category.toLowerCase()} concerns`,

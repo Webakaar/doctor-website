@@ -6,15 +6,24 @@ export async function generateMetadata(): Promise<Metadata> {
   try {
     const db = await readDb();
     const seo = db.websiteSettings.seoSettings;
+    const iconUrl = db.websiteSettings.logoUrl || "/images/doclogo.png";
     return {
       title: seo.homeTitle || db.websiteSettings.hospitalName,
-      description: seo.homeDescription || db.websiteSettings.tagline
+      description: seo.homeDescription || db.websiteSettings.tagline,
+      icons: {
+        icon: iconUrl,
+        apple: iconUrl
+      }
     };
   } catch {
     return {
-      title: "AuraCare Multispeciality Hospital | Book Doctor Appointments Online",
+      title: "BookMyDoc India | Book Doctor Appointments Online",
       description:
-        "Book appointments online with senior specialists across Cardiology, Orthopedics, Pediatrics, Neurology, Dermatology, and Internal Medicine."
+        "Book appointments online with senior specialists across Cardiology, Orthopedics, Pediatrics, Neurology, Dermatology, and Internal Medicine.",
+      icons: {
+        icon: "/images/doclogo.png",
+        apple: "/images/doclogo.png"
+      }
     };
   }
 }

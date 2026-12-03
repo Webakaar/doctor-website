@@ -25,7 +25,7 @@ export default async function AboutPage() {
           aria-hidden="true"
           className="pointer-events-none absolute -right-10 top-4 select-none text-[10rem] font-black uppercase leading-none tracking-tighter text-white/[0.04]"
         >
-          AURACARE
+          BOOKMYDOC
         </div>
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold text-sky-200">

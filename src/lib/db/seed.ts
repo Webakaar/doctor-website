@@ -124,7 +124,7 @@ export function createSeedDatabase(): HospitalDatabase {
       experienceYears: 14,
       specialty: "Senior Consultant Cardiologist",
       biography:
-        "Dr. Arjun Mehta specialises in preventive cardiology, heart failure management, and non-invasive cardiac imaging. He leads AuraCare's Preventive Heart Clinic with a focus on clear patient communication.",
+        "Dr. Arjun Mehta specialises in preventive cardiology, heart failure management, and non-invasive cardiac imaging. He leads BookMyDoc India's Preventive Heart Clinic with a focus on clear patient communication.",
       consultationFee: 900,
       slotDurationMins: 30,
       serviceIds: [services[0].id, services[5].id],
@@ -320,12 +320,12 @@ export function createSeedDatabase(): HospitalDatabase {
     coupons: [],
     websiteSettings: {
       id: "default",
-      hospitalName: "AuraCare Multispeciality Hospital",
+      hospitalName: "BookMyDoc India",
       tagline: "Compassionate Clinical Excellence, Every Single Visit",
-      logoUrl: "",
+      logoUrl: "/images/doclogo.png",
       phone: "+91 22 4890 3200",
       emergencyPhone: "+91 22 4890 9911",
-      email: "care@auracarehospital.example",
+      email: "info@bookmydocindia.com",
       address: "42 Marine Drive Healthcare Boulevard, Mumbai 400020",
       workingHours: "OPD: Mon–Sat 8:30 AM – 8:00 PM | 24×7 Emergency & Trauma Care",
       mapLink: "https://maps.google.com/?q=Marine+Drive+Mumbai",
@@ -334,7 +334,7 @@ export function createSeedDatabase(): HospitalDatabase {
         "Explore verified hospital specialities, view real-time doctor slot availability, and book your consultation online with instant confirmation.",
       heroCtaText: "Book Doctor",
       aboutIntro:
-        "AuraCare Multispeciality Hospital delivers ethical, evidence-based medical care across six core specialities under one roof. Designed around patient comfort and transparent clinical guidance, our facility brings senior specialists, modern diagnostics, and streamlined digital booking together.",
+        "BookMyDoc India delivers ethical, evidence-based medical care across six core specialities under one roof. Designed around patient comfort and transparent clinical guidance, our facility brings senior specialists, modern diagnostics, and streamlined digital booking together.",
       aboutMission:
         "To provide accessible, accurate, and compassionate healthcare where every patient receives unhurried attention and clear clinical guidance.",
       aboutVision:
@@ -455,15 +455,15 @@ export function createSeedDatabase(): HospitalDatabase {
         youtube: "https://youtube.com"
       },
       footerText:
-        "© 2026 AuraCare Multispeciality Hospital. Dedicated to safe, ethical, and patient-first healthcare.",
+        "© 2026 BookMyDoc India. Dedicated to safe, ethical, and patient-first healthcare.",
       seoSettings: {
-        homeTitle: "AuraCare Multispeciality Hospital | Book Doctor Appointments Online",
+        homeTitle: "BookMyDoc India | Book Doctor Appointments Online",
         homeDescription:
           "Book appointments online with senior specialists in Cardiology, Orthopedics, Pediatrics, Neurology, Dermatology, and Internal Medicine.",
-        aboutTitle: "About AuraCare Hospital | Clinical Excellence & Facilities",
-        servicesTitle: "Medical Services & Specialities | AuraCare Hospital",
-        doctorsTitle: "Our Doctors & Specialists | AuraCare Hospital",
-        contactTitle: "Contact & Emergency Info | AuraCare Hospital"
+        aboutTitle: "About BookMyDoc India | Clinical Excellence & Facilities",
+        servicesTitle: "Medical Services & Specialities | BookMyDoc India",
+        doctorsTitle: "Our Doctors & Specialists | BookMyDoc India",
+        contactTitle: "Contact & Emergency Info | BookMyDoc India"
       },
       bookingSettings: {
         bookingFlowOrder: "service_first",

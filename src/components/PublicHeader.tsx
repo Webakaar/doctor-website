@@ -6,7 +6,6 @@ import { useEffect, useState } from "react";
 import {
   ArrowUpRight,
   Clock,
-  Cross,
   MapPin,
   Menu,
   Phone,
@@ -64,9 +63,7 @@ export function PublicHeader({
     { href: "/contact", label: "Contact" }
   ];
 
-  const brandShort = hospitalName.split(" ")[0] || "AuraCare";
-  const brandSub =
-    hospitalName.split(" ").slice(1).join(" ") || "Multispeciality Hospital";
+  const resolvedLogo = logoUrl || "/images/doclogo.png";
 
   return (
     <header
@@ -90,7 +87,7 @@ export function PublicHeader({
             </span>
             <span className="hidden items-center gap-1.5 sm:inline-flex">
               <MapPin className="h-3 w-3 text-sky-300" />
-              <span>Multispeciality Care &amp; Digital Booking</span>
+              <span>Trusted Care &amp; Digital Booking</span>
             </span>
           </div>
 
@@ -113,26 +110,13 @@ export function PublicHeader({
       {/* Main Editorial Navigation */}
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-2.5">
-          {logoUrl ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={logoUrl}
-              alt={hospitalName}
-              className="h-10 w-10 rounded-xl object-cover"
-            />
-          ) : (
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#0b71c7] to-[#06213e] text-white shadow-sm transition-transform duration-300 group-hover:scale-105">
-              <Cross className="h-5 w-5" />
-            </div>
-          )}
-          <div className="leading-tight">
-            <span className="block text-base font-extrabold tracking-tight text-slate-900 sm:text-lg">
-              {brandShort}
-            </span>
-            <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500">
-              {brandSub}
-            </span>
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={resolvedLogo}
+            alt={hospitalName}
+            className="h-10 w-auto max-w-[180px] object-contain transition-transform duration-300 group-hover:scale-[1.02] sm:h-11 sm:max-w-[220px]"
+          />
+          <span className="sr-only">{hospitalName}</span>
         </Link>
 
         <nav className="hidden items-center gap-1 rounded-full border border-slate-200/70 bg-slate-50/80 p-1 lg:flex">

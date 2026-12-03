@@ -43,6 +43,7 @@ export default async function ReceptionPanelLayout({
     <PanelShell
       title="Reception Queue Desk"
       hospitalName={db.websiteSettings.hospitalName}
+      logoUrl={db.websiteSettings.logoUrl}
       user={user}
       navItems={navItems}
     >

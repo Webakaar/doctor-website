@@ -1,5 +1,3 @@
-import { Cross } from "lucide-react";
-
 export default function Loading() {
   return (
     <div className="relative flex min-h-screen flex-col items-center justify-center bg-[#f8fafc] px-4">
@@ -10,22 +8,16 @@ export default function Loading() {
 
       {/* Centered Branded Logo Preloader */}
       <div className="flex flex-col items-center">
-        <div className="relative flex h-24 w-24 items-center justify-center">
-          <div className="animate-pulse-ring absolute inset-0 rounded-full bg-sky-100/70" />
-          <div className="absolute inset-1 animate-spin rounded-full border-2 border-slate-200/80 border-t-[#0b71c7]" />
-          <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-[#0b71c7] to-[#06213e] text-white shadow-lg shadow-sky-900/15">
-            <Cross className="h-7 w-7" />
-          </div>
+        <div className="animate-pulse rounded-2xl border border-slate-200/80 bg-white px-6 py-4 shadow-lg shadow-sky-900/10">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/doclogo.png"
+            alt="BookMyDoc India"
+            className="h-12 w-auto max-w-[220px] object-contain sm:h-14"
+          />
         </div>
 
-        <p className="mt-4 text-lg font-extrabold tracking-tight text-slate-900">
-          AuraCare
-        </p>
-        <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500">
-          Multispeciality Hospital
-        </p>
-
-        <div className="mt-4 flex items-center gap-1.5" aria-hidden="true">
+        <div className="mt-5 flex items-center gap-1.5" aria-hidden="true">
           <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-[#0b71c7] [animation-delay:-0.25s]" />
           <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-[#0b71c7] [animation-delay:-0.12s]" />
           <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-[#0b71c7]" />
